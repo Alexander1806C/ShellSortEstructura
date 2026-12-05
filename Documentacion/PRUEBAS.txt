@@ -1,1 +1,0 @@
-PRUEBAS OK: 1765 verificaciones. Tipos, sentidos, vacíos, repetidos, límites, traza y contadores.
